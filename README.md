@@ -157,6 +157,7 @@ This phase focuses on **cutting-edge AI techniques** that enable robots to **lea
 ### 📚 Resources:  
 - **Deep Reinforcement Learning** - Coursera  
 - **AI for Robotics** - Udacity  
+- **[BotsTest](https://botstest.com/)** - [Imitation learning project roadmap](https://botstest.com/roadmaps/research/imitation-learning-data-policy/) for checking demonstration data, training a bounded task, and evaluating held-out cases.
 
 ### 💡 Projects:  
 - Train an **AI-powered robotic hand**.  
